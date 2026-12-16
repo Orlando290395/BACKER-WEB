@@ -12,15 +12,17 @@
     <p class="volver"><a href="./">← BACKER</a></p>
 
     <h1>Política de privacidad</h1>
-    <p class="fecha">Última actualización: 15 de diciembre de 2026</p>
+    <p class="fecha">Última actualización: 16 de diciembre de 2026</p>
 
     <p>BACKER es un programa para Windows que respalda bases de datos de SQL Server y guarda las copias en Google Drive. Funciona por completo en el equipo donde se instala: no hay ningún servidor de BACKER, y quien lo desarrolla no recibe ningún dato.</p>
 
     <h2>Qué datos maneja</h2>
     <ul>
       <li><strong>Las bases de datos que eliges respaldar.</strong> BACKER las copia y las comprime en el equipo y, si lo configuras, sube esas copias a Google Drive.</li>
-      <li><strong>Los datos de conexión a SQL Server:</strong> el nombre del servidor y, si los indicas, el usuario y la contraseña. Solo se usan para conectarse a ese servidor.</li>
-      <li><strong>La autorización de Google.</strong> Cuando conectas tu cuenta, Google le da a BACKER un permiso de acceso, que BACKER guarda en el equipo cifrado con la protección de datos de Windows (DPAPI). BACKER nunca ve tu contraseña de Google.</li>
+      <li><strong>Los datos de conexión a SQL Server:</strong> el nombre del servidor y, si los indicas, el usuario y la contraseña. La contraseña se guarda en el equipo cifrada con DPAPI y solo se usa para conectarse a ese servidor.</li>
+      <li><strong>La autorización de Google.</strong> Cuando conectas tu cuenta, Google le da a BACKER un permiso de acceso, que BACKER guarda en el equipo cifrado con la protección de datos de Windows (DPAPI), en una carpeta que solo pueden leer el sistema y los administradores. BACKER nunca ve tu contraseña de Google.</li>
+      <li><strong>La contraseña de cifrado</strong>, si activas el cifrado de los respaldos. Se guarda en el equipo cifrada con DPAPI y no sale de él.</li>
+      <li><strong>Un historial de respaldos</strong> guardado en el equipo: fechas, nombres de las bases y de los archivos, tamaños, resultados y mensajes de error.</li>
     </ul>
 
     <h2>Cómo usa los datos de Google</h2>
@@ -28,6 +30,8 @@
     <ul>
       <li>crea su carpeta de respaldos y sube a ella los archivos;</li>
       <li>consulta esos archivos para comprobar que llegaron completos;</li>
+      <li>consulta el espacio libre de tu Google Drive, para no empezar una subida que no cabe;</li>
+      <li>lee la dirección de correo de la cuenta, solo para mostrarte en qué cuenta quedó autorizado el equipo; no la guarda ni la envía a nadie;</li>
       <li>borra los respaldos antiguos que él mismo subió, solo si configuras cuántos conservar.</li>
     </ul>
     <p>BACKER no puede ver ni modificar ningún otro archivo de tu Google Drive.</p>
