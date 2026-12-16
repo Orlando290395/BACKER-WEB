@@ -12,7 +12,7 @@
     <p class="volver"><a href="./">← BACKER</a></p>
 
     <h1>Política de privacidad</h1>
-    <p class="fecha">Última actualización: 16 de diciembre de 2026</p>
+    <p class="fecha">Última actualización: <time datetime="2026-12-16">16 de diciembre de 2026</time></p>
 
     <p>BACKER es un programa para Windows que respalda bases de datos de SQL Server y guarda las copias en Google Drive. Funciona por completo en el equipo donde se instala: no hay ningún servidor de BACKER, y quien lo desarrolla no recibe ningún dato.</p>
 
@@ -32,6 +32,7 @@
     <ul>
       <li>crea su carpeta de respaldos y sube a ella los archivos;</li>
       <li>consulta esos archivos para comprobar que llegaron completos;</li>
+      <li>lista y descarga los respaldos que él mismo subió, cuando pides verlos o restaurar uno;</li>
       <li>consulta el espacio libre de tu Google Drive, para no empezar una subida que no cabe;</li>
       <li>lee la dirección de correo de la cuenta, solo para mostrarte en qué cuenta quedó autorizado el equipo; no la guarda ni la envía a nadie;</li>
       <li>borra los respaldos antiguos que él mismo subió, solo si configuras cuántos conservar.</li>
@@ -44,6 +45,8 @@
 
     <h2>Dónde quedan los datos</h2>
     <p>Los respaldos quedan en el equipo, en tu Google Drive o en los dos sitios, según cómo lo configures. BACKER no guarda copias en ningún otro lugar. Los archivos temporales que crea durante el respaldo se borran al terminar; si un respaldo se interrumpe, los restos se borran pasadas 24 horas.</p>
+
+    <p>Al restaurar, el respaldo se descarga a una carpeta temporal del equipo y se borra al terminar. Antes de reemplazar una base, BACKER guarda en el equipo una copia de la base actual, que no se sube a ningún lado.</p>
 
     <h2>Cómo retirar el acceso</h2>
     <p>Puedes quitarle a BACKER el acceso a tu cuenta cuando quieras, desde la <a href="https://myaccount.google.com/permissions">página de permisos de tu cuenta de Google</a>. Desde ese momento, la autorización guardada en el equipo deja de servir. Los respaldos ya subidos siguen en tu Google Drive hasta que tú los borres.</p>
