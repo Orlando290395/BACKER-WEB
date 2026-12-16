@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BACKER · Respaldos de SQL Server en Google Drive</title>
+  <meta name="description" content="BACKER es un programa para Windows que respalda bases de datos de SQL Server y guarda las copias en Google Drive.">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main>
+    <h1>BACKER</h1>
+    <p class="lema">Respaldos de SQL Server en Google Drive.</p>
+
+    <p>BACKER es un programa para Windows que hace copias de seguridad de bases de datos de SQL Server y las guarda en Google Drive. Se instala en el equipo donde está SQL Server y trabaja solo desde ahí: no hay ningún servidor de BACKER de por medio.</p>
+
+    <h2>Qué hace</h2>
+    <ul>
+      <li>Respalda las bases de datos que elijas y comprueba que cada respaldo es válido.</li>
+      <li>Comprime cada respaldo en un archivo ZIP y calcula su huella SHA-256, que permite detectar si el archivo se daña.</li>
+      <li>Sube el archivo a una carpeta de Google Drive y comprueba que llegó completo.</li>
+      <li>Si se lo indicas, conserva solo los respaldos más recientes y borra los antiguos.</li>
+    </ul>
+
+    <h2>Qué permiso pide en Google</h2>
+    <p>Para usar Google Drive, BACKER pide el permiso <code>drive.file</code>. Con él solo puede ver y modificar los archivos que él mismo crea: no puede leer, cambiar ni borrar el resto de tu Google Drive. La autorización se guarda cifrada en el equipo y puedes retirarla cuando quieras desde tu cuenta de Google.</p>
+
+    <p>Los detalles están en la <a href="privacidad.html">política de privacidad</a>.</p>
+  </main>
+
+  <footer>
+    <p>Google Drive es una marca de Google LLC y SQL Server es una marca de Microsoft Corporation. BACKER no está afiliado a ninguna de las dos.</p>
+  </footer>
+</body>
+</html>

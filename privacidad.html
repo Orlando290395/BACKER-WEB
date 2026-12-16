@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · BACKER</title>
+  <meta name="description" content="Qué datos maneja BACKER y cómo usa Google Drive.">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main>
+    <p class="volver"><a href="./">← BACKER</a></p>
+
+    <h1>Política de privacidad</h1>
+    <p class="fecha">Última actualización: 15 de diciembre de 2026</p>
+
+    <p>BACKER es un programa para Windows que respalda bases de datos de SQL Server y guarda las copias en Google Drive. Funciona por completo en el equipo donde se instala: no hay ningún servidor de BACKER, y quien lo desarrolla no recibe ningún dato.</p>
+
+    <h2>Qué datos maneja</h2>
+    <ul>
+      <li><strong>Las bases de datos que eliges respaldar.</strong> BACKER las copia y las comprime en el equipo y, si lo configuras, sube esas copias a Google Drive.</li>
+      <li><strong>Los datos de conexión a SQL Server:</strong> el nombre del servidor y, si los indicas, el usuario y la contraseña. Solo se usan para conectarse a ese servidor.</li>
+      <li><strong>La autorización de Google.</strong> Cuando conectas tu cuenta, Google le da a BACKER un permiso de acceso, que BACKER guarda en el equipo cifrado con la protección de datos de Windows (DPAPI). BACKER nunca ve tu contraseña de Google.</li>
+    </ul>
+
+    <h2>Cómo usa los datos de Google</h2>
+    <p>BACKER usa la API de Google Drive con el permiso <code>drive.file</code>, que solo da acceso a los archivos que BACKER crea. Con ese permiso, BACKER:</p>
+    <ul>
+      <li>crea su carpeta de respaldos y sube a ella los archivos;</li>
+      <li>consulta esos archivos para comprobar que llegaron completos;</li>
+      <li>borra los respaldos antiguos que él mismo subió, solo si configuras cuántos conservar.</li>
+    </ul>
+    <p>BACKER no puede ver ni modificar ningún otro archivo de tu Google Drive.</p>
+
+    <h2>Con quién se comparten</h2>
+    <p>Con nadie. BACKER no envía datos a quien lo desarrolla ni a terceros, no muestra publicidad y no recoge estadísticas de uso. Solo se comunica con Google, para iniciar sesión y usar Google Drive, y, si activas los avisos por correo, con el servidor de correo que tú indiques. Esos avisos llevan el resultado de cada respaldo, nunca el contenido de las bases de datos.</p>
+    <p>El uso que hace BACKER de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+    <h2>Dónde quedan los datos</h2>
+    <p>Los respaldos quedan en el equipo, en tu Google Drive o en los dos sitios, según cómo lo configures. BACKER no guarda copias en ningún otro lugar. Los archivos temporales que crea durante el respaldo se borran al terminar.</p>
+
+    <h2>Cómo retirar el acceso</h2>
+    <p>Puedes quitarle a BACKER el acceso a tu cuenta cuando quieras, desde la <a href="https://myaccount.google.com/permissions">página de permisos de tu cuenta de Google</a>. Desde ese momento, la autorización guardada en el equipo deja de servir. Los respaldos ya subidos siguen en tu Google Drive hasta que tú los borres.</p>
+
+    <h2>Cambios</h2>
+    <p>Si BACKER cambia la forma en que trata los datos, esta página se actualizará y la fecha de arriba cambiará.</p>
+
+    <h2>Contacto</h2>
+    <p>Si tienes dudas sobre esta política, abre una consulta en la <a href="https://github.com/Orlando290395/backer-web/issues">página del proyecto en GitHub</a>.</p>
+  </main>
+
+  <footer>
+    <p>Google Drive es una marca de Google LLC y SQL Server es una marca de Microsoft Corporation. BACKER no está afiliado a ninguna de las dos.</p>
+  </footer>
+</body>
+</html>
