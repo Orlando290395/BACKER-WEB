@@ -23,6 +23,8 @@
       <li><strong>La autorización de Google.</strong> Cuando conectas tu cuenta, Google le da a BACKER un permiso de acceso, que BACKER guarda en el equipo cifrado con la protección de datos de Windows (DPAPI), en una carpeta que solo pueden leer el sistema y los administradores. BACKER nunca ve tu contraseña de Google.</li>
       <li><strong>La contraseña de cifrado</strong>, si activas el cifrado de los respaldos. Se guarda en el equipo cifrada con DPAPI y no sale de él.</li>
       <li><strong>Un historial de respaldos</strong> guardado en el equipo: fechas, nombres de las bases y de los archivos, tamaños, resultados y mensajes de error.</li>
+      <li><strong>Un registro de actividad</strong> (log) guardado en el equipo: qué respaldos se hicieron, cuándo, con qué resultado y los mensajes de error. Se conservan los últimos 30 días.</li>
+      <li><strong>La contraseña del correo</strong>, si configuras avisos por correo. Se guarda en el equipo cifrada con DPAPI.</li>
     </ul>
 
     <h2>Cómo usa los datos de Google</h2>
@@ -37,11 +39,11 @@
     <p>BACKER no puede ver ni modificar ningún otro archivo de tu Google Drive.</p>
 
     <h2>Con quién se comparten</h2>
-    <p>Con nadie. BACKER no envía datos a quien lo desarrolla ni a terceros, no muestra publicidad y no recoge estadísticas de uso. Solo se comunica con Google, para iniciar sesión y usar Google Drive, y, si activas los avisos por correo, con el servidor de correo que tú indiques. Esos avisos llevan el resultado de cada respaldo, nunca el contenido de las bases de datos.</p>
+    <p>Con nadie. BACKER no envía datos a quien lo desarrolla ni a terceros, no muestra publicidad y no recoge estadísticas de uso. Solo se comunica con Google, para iniciar sesión y usar Google Drive, y, si activas los avisos por correo, con el servidor de correo que tú indiques. A ese servidor le envía el resumen de cada respaldo (nombre del equipo y de las bases, tamaños, resultados y errores) para que lo entregue a las direcciones que elijas; nunca el contenido de las bases de datos.</p>
     <p>El uso que hace BACKER de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
 
     <h2>Dónde quedan los datos</h2>
-    <p>Los respaldos quedan en el equipo, en tu Google Drive o en los dos sitios, según cómo lo configures. BACKER no guarda copias en ningún otro lugar. Los archivos temporales que crea durante el respaldo se borran al terminar.</p>
+    <p>Los respaldos quedan en el equipo, en tu Google Drive o en los dos sitios, según cómo lo configures. BACKER no guarda copias en ningún otro lugar. Los archivos temporales que crea durante el respaldo se borran al terminar; si un respaldo se interrumpe, los restos se borran pasadas 24 horas.</p>
 
     <h2>Cómo retirar el acceso</h2>
     <p>Puedes quitarle a BACKER el acceso a tu cuenta cuando quieras, desde la <a href="https://myaccount.google.com/permissions">página de permisos de tu cuenta de Google</a>. Desde ese momento, la autorización guardada en el equipo deja de servir. Los respaldos ya subidos siguen en tu Google Drive hasta que tú los borres.</p>
