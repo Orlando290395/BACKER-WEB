@@ -12,9 +12,9 @@
     <p class="volver"><a href="./">← BACKER</a></p>
 
     <h1>Política de privacidad</h1>
-    <p class="fecha">Última actualización: <time datetime="2026-12-18">18 de diciembre de 2026</time></p>
+    <p class="fecha">Última actualización: <time datetime="2026-12-19">19 de diciembre de 2026</time></p>
 
-    <p>BACKER es un programa para Windows que respalda bases de datos de SQL Server y guarda las copias en Google Drive. Funciona por completo en el equipo donde se instala: no hay ningún servidor de BACKER, y quien lo desarrolla no recibe ningún dato.</p>
+    <p>BACKER es un programa para Windows que respalda bases de datos de SQL Server y guarda las copias en Google Drive. Los respaldos se hacen por completo en el equipo donde se instala y van a la cuenta de Google Drive que se autorice. El único servidor de BACKER sirve para descargar el programa y sus actualizaciones: nunca recibe las bases de datos, los respaldos ni las contraseñas.</p>
 
     <h2>Qué datos maneja</h2>
     <ul>
@@ -29,6 +29,10 @@
       <li><strong>Los avisos que no se pudieron enviar.</strong> Si no hay conexión con el servidor de correo, el aviso se guarda en el equipo y se borra cuando sale o, como máximo, a los 30 días.</li>
     </ul>
 
+    <h2>Actualizaciones</h2>
+    <p>BACKER consulta una vez al día, en <code>backer.musalink.com</code>, si hay una versión nueva, y la descarga de ahí. En esa consulta, el servidor recibe la dirección IP del equipo y la versión de BACKER instalada, como en cualquier descarga de internet. No se envía nada más: ni el nombre del equipo, ni el de las bases, ni datos de los respaldos.</p>
+    <p>Antes de instalar una versión, BACKER comprueba que esté firmada por quien lo desarrolla. Puedes desactivar las actualizaciones automáticas en «Acerca de». Entonces BACKER solo se comunica con ese servidor cuando pulsas «Buscar ahora».</p>
+
     <h2>Cómo usa los datos de Google</h2>
     <p>BACKER usa la API de Google Drive con el permiso <code>drive.file</code>, que solo da acceso a los archivos que BACKER crea. Con ese permiso, BACKER:</p>
     <ul>
@@ -42,7 +46,7 @@
     <p>BACKER no puede ver ni modificar ningún otro archivo de tu Google Drive.</p>
 
     <h2>Con quién se comparten</h2>
-    <p>BACKER no envía datos a quien lo desarrolla, no muestra publicidad y no recoge estadísticas de uso. Se comunica con Google para iniciar sesión y usar Google Drive. Si activas los avisos por correo, envía al servidor de correo que tú indiques el resumen de cada respaldo (nombre del equipo y de las bases, tamaños, resultados y errores) para que lo entregue a las direcciones que elijas. El mensaje nunca incluye el contenido de las bases de datos.</p>
+    <p>BACKER no muestra publicidad, no recoge estadísticas de uso y no envía a quien lo desarrolla más que lo indicado en «Actualizaciones». Se comunica con Google para iniciar sesión y usar Google Drive. Si activas los avisos por correo, envía al servidor de correo que tú indiques el resumen de cada respaldo (nombre del equipo y de las bases, tamaños, resultados y errores) para que lo entregue a las direcciones que elijas. El mensaje nunca incluye el contenido de las bases de datos.</p>
     <p>Si en el equipo falta el controlador ODBC de SQL Server, el instalador lo descarga del sitio de Microsoft con tu autorización. Esa descarga no lleva datos del usuario ni de sus bases.</p>
     <p>El uso que hace BACKER de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
 
